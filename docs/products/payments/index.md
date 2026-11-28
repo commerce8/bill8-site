@@ -1,7 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
+title: "Bill8:Payments - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-payments/edit/main/PRODUCT.md
 ---
-
 # Bill8:Payments - the charge lifecycle
 
 The charge lifecycle service: from a payment intent through
@@ -19,14 +23,5 @@ delegated to [Bank8:Payments](https://bank8.dev/docs/products/payments/)).
 - **Refunds & disputes** - full and partial refunds; dispute
   lifecycle with evidence windows; every state transition audited.
 - **Screened before money moves** - every charge passes Bill8:Risk
-  before the rail call (see [Risk](/docs/products/risk)).
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/payments/) - the maintainer's README in the consolidated reference section.
+  before the rail call (see [Risk](https://bill8.dev/docs/products/risk/)).
 

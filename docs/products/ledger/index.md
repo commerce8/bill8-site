@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Bill8:Ledger - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-ledger/edit/main/PRODUCT.md
 ---
-
 # Bill8:Ledger - the money engine
 
 Every money position and movement in the bill8 vertical: Bill8:Ledger
@@ -20,13 +24,4 @@ moves money by asking it to post - nothing shadow-writes.
   `(env_id, idempotency_key)`; terminal states never regress.
 - **Event-sourced** - balances rebuild from the posting stream; the
   books are replayable, never a mystery.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/ledger/) - the maintainer's README in the consolidated reference section.
 

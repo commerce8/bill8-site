@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Bill8 Admin - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-admin/edit/main/PRODUCT.md
 ---
-
 # Admin - staff administration
 
 The staff administration surface: merchant onboarding, the risk
@@ -21,7 +25,4 @@ Sentin8:Dash with zero compile-time coupling.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/admin/) - the maintainer's README in the consolidated reference section.
 

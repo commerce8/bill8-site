@@ -1,7 +1,11 @@
 ---
-sidebar_position: 5
+sidebar_position: 1
+title: "Bill8:Webhooks - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-webhooks/edit/main/PRODUCT.md
 ---
-
 # Bill8:Webhooks - signed event delivery
 
 The outbound integration surface: it consumes domain events from
@@ -21,13 +25,4 @@ never miss an event silently.
   dashboard.
 - **Delivery history** - every attempt is visible with response
   codes; debugging an integration is a query, not a support ticket.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/webhooks/) - the maintainer's README in the consolidated reference section.
 

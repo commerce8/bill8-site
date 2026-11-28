@@ -1,7 +1,11 @@
 ---
-sidebar_position: 3
+sidebar_position: 1
+title: "Portal - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-portal/edit/main/PRODUCT.md
 ---
-
 # Portal - the payer self-service
 
 The payer's own records: invoices, subscription management, payment
@@ -19,7 +23,4 @@ methods, and history - self-service without a support ticket.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/portal/) - the maintainer's README in the consolidated reference section.
 

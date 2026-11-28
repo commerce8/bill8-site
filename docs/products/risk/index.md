@@ -1,7 +1,11 @@
 ---
-sidebar_position: 6
+sidebar_position: 1
+title: "Bill8:Risk - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-risk/edit/main/PRODUCT.md
 ---
-
 # Bill8:Risk - fraud prevention
 
 Fraud prevention as a gate, not a report: declarative rules and
@@ -21,13 +25,4 @@ queue adjudicates the gray zone.
   regress.
 - **Rule authoring** - rules are data; a merchant's fraud team
   tunes the rule set without a release.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/risk/) - the maintainer's README in the consolidated reference section.
 

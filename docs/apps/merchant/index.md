@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "Bill8:Merchant - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-merchant/edit/main/PRODUCT.md
 ---
-
 # Merchant - the operator dashboard
 
 The merchant operator's single surface: payments and settlements,
@@ -20,7 +24,4 @@ everything the merchant needs to run their commerce operation.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/merchant/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
+title: "Checkout - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/commerce8/bill8-checkout/edit/main/PRODUCT.md
 ---
-
 # Checkout - the payer capture flow
 
 The payer-facing checkout: payment method capture and charge
@@ -20,7 +24,4 @@ payer needs, nothing else.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/checkout/) - the maintainer's README in the consolidated reference section.
 

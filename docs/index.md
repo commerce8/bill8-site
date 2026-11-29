@@ -17,7 +17,7 @@ graph TD
         MER["Merchant (operator)"]
         CHK["Checkout (payer)"]
         POR["Portal (payer)"]
-        ADM["Admin (staff, RFW)"]
+        ADM["Admin (staff, SDUI)"]
     end
     subgraph vertical["bill8 vertical"]
         PAY["Bill8:Payments"]

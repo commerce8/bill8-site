@@ -13,13 +13,13 @@ design: all backend access rides the Sentin8:BFF proxy.
 | [Merchant](/docs/apps/merchant) | operators - payments, billing, accounts, reporting |
 | [Checkout](/docs/apps/checkout) | payers - payment capture and confirmation |
 | [Portal](/docs/apps/portal) | payers - invoices, subscriptions, payment methods |
-| [Admin](/docs/apps/admin) | staff - onboarding, risk review, webhook monitoring (RFW) |
+| [Admin](/docs/apps/admin) | staff - onboarding, risk review, webhook monitoring (SDUI) |
 
 ## Merchant - the operator dashboard
 
 The merchant's single surface: payments and settlements, billing
 and subscriptions, connected accounts, and reporting - rendered
-from the vertical's RFW definitions and live data hooks.
+from the vertical's SDUI definitions and live data hooks.
 
 ## Checkout - the payer capture
 
@@ -36,7 +36,7 @@ every surface.
 ## Admin - staff administration
 
 Merchant onboarding, the risk review queue, and webhook delivery
-monitoring - RFW-rendered in Sentin8:Dash with zero compile-time
+monitoring - SDUI-rendered in Sentin8:Dash with zero compile-time
 coupling.
 
 Each app's reference section carries its full docs:

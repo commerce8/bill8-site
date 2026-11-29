@@ -136,7 +136,7 @@
       "name": "Bill8 Admin",
       "repo": "bill8-admin",
       "org": "commerce8",
-      "summary": "The staff administration surface (RFW-rendered in Dash): merchant onboarding, risk review queues, webhook monitoring."
+      "summary": "The staff administration surface (SDUI-rendered in Dash): merchant onboarding, risk review queues, webhook monitoring."
     }
   ],
   "sdks": [

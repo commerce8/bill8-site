@@ -424,7 +424,7 @@
             "bill8:payments:disputes:write": []
           }
         ],
-        "description": "Resolve dispute.\n\nclose a dispute with an outcome\n(PAY-6). A `lost` dispute claws the funds back via a ledger\nreversal transaction (the ONLY money movement) and returns the\ncharge to `succeeded` minus the disputed amount; a `won` dispute\nkeeps the charge as-is. The `under_review → won|lost` transition is\nguarded - resolving twice is a 409, never a second clawback."
+        "description": "Resolve dispute.\n\nclose a dispute with an outcome\n. A `lost` dispute claws the funds back via a ledger\nreversal transaction (the ONLY money movement) and returns the\ncharge to `succeeded` minus the disputed amount; a `won` dispute\nkeeps the charge as-is. The `under_review → won|lost` transition is\nguarded - resolving twice is a 409, never a second clawback."
       }
     },
     "/v1/health": {
@@ -1603,7 +1603,7 @@
       },
       "SetupIntent": {
         "type": "object",
-        "description": "A setup intent - saving a payment method for later use without a\ncharge (PAY-5). The lifecycle mirrors the payment intent's\nconfirmation phase minus the money movement.",
+        "description": "A setup intent - saving a payment method for later use without a\ncharge. The lifecycle mirrors the payment intent's\nconfirmation phase minus the money movement.",
         "required": [
           "id",
           "env_id",

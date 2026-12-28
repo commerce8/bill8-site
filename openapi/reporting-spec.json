@@ -50,7 +50,7 @@
             "sentin8:cron:write": []
           }
         ],
-        "description": "Run report schedules.\n\nthe Cron proxy-back\ntick. Creates one run per enabled schedule for the current period;\nthe run's (env, type, period) uniqueness (RPT-2) makes two ticks in\none window produce exactly one run."
+        "description": "Run report schedules.\n\nthe Cron proxy-back\ntick. Creates one run per enabled schedule for the current period;\nthe run's (env, type, period) uniqueness makes two ticks in\none window produce exactly one run."
       }
     },
     "/v1/report-runs": {

@@ -175,5 +175,13 @@
       "label": "Bill8 payments settle through Bank8:Payments",
       "url": "https://bank8.dev/docs/products/payments/"
     }
-  ]
+  ],
+  "ogCard": {
+    "motif": "recurring",
+    "descriptor": [
+      "Recurring revenue and payments in one",
+      "vertical, with signed retried webhooks."
+    ],
+    "footer": "Billing  ·  Payments  ·  Subscriptions"
+  }
 }
